@@ -51,18 +51,18 @@ nav a:hover {
 
 .intro-container {
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     justify-content: center;
-    height: 100vh;
-    width: 100vw;
+    align-items: stretch;
+    gap: 30px;
+    width: 90%;
+    max-height: 100vh;
     background-image: url("../portfolio-page/images/home-background.png");
-    background-size: auto;
-    background-position: center center;
+    background-size: cover;
+    background-position: center;
     background-repeat: no-repeat;
     position: relative;
-    padding: 0;
-    margin-top: -150px;
-    margin-bottom: 45.5px;
+    padding: 0px 75px 50px;
 }
 
 .intro-container::before {
@@ -77,8 +77,8 @@ nav a:hover {
 }
 
 .intro {
-    margin: 250px auto;
-    margin-top: 500px;
+    margin: 50px auto;
+    margin-top: 300px;
     background-color: rgb(68, 67, 67, 0.5);
     max-width: 750px;
     border-radius: 8px;
@@ -132,4 +132,23 @@ footer {
 .footer-links a:hover {
     color: #2b6289;
     transform: color 0.3s;
+}
+
+@media (max-width:600px)
+{
+    .intro-container {
+        flex-direction: column;
+        align-items: center;
+        padding: 250px 15px 30px;
+    }
+
+    .intro {
+        width: 100%;
+        padding: 25px;
+        margin: auto;
+    }
+
+    footer {
+        margin-top: 200px;
+    }
 }
